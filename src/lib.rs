@@ -3,7 +3,6 @@
 //! Warning: The traits are conditionally implemented based on the target pointer width,
 //! so they can make your crate less portable.
 
-#![feature(i128_type)]
 #![warn(missing_docs)]
 
 #![no_std]
